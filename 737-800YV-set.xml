@@ -78,23 +78,23 @@
 			</config>
 		</view>
 
-		<view n="106">
-			<name>Copilot</name>
+		<view n="100">
+			<name>Overhead Panel</name>
 			<type>lookfrom</type>
 			<internal archive="y">true</internal>
 			<config>
 				<from-model type="bool">true</from-model>
 				<from-model-idx type="int">0</from-model-idx>
-				<default-field-of-view-deg type="double">60</default-field-of-view-deg>
-				<pitch-offset-deg>-16</pitch-offset-deg>
+				<default-field-of-view-deg type="double">108</default-field-of-view-deg>
+				<pitch-offset-deg>50</pitch-offset-deg>
 				<heading-offset-deg>0</heading-offset-deg>
-				<x-offset-m archive="y">0.51</x-offset-m>
-				<y-offset-m archive="y">1.28</y-offset-m>
-				<z-offset-m archive="y">-16.98</z-offset-m>
+				<x-offset-m archive="y">0</x-offset-m>
+				<y-offset-m archive="y">1.26</y-offset-m>
+				<z-offset-m archive="y">-17.26</z-offset-m>
 			</config>
 		</view>
 
-		<view n="100">
+		<view n="101">
 			<name>CDU View</name>
 			<type>lookfrom</type>
 			<internal archive="y">true</internal>
@@ -109,7 +109,24 @@
 				<z-offset-m archive="y">-17.535</z-offset-m>
 			</config>
 		</view>
-		<view n="101">
+		
+		<view n="102">
+			<name>Copilot</name>
+			<type>lookfrom</type>
+			<internal archive="y">true</internal>
+			<config>
+				<from-model type="bool">true</from-model>
+				<from-model-idx type="int">0</from-model-idx>
+				<default-field-of-view-deg type="double">60</default-field-of-view-deg>
+				<pitch-offset-deg>-16</pitch-offset-deg>
+				<heading-offset-deg>0</heading-offset-deg>
+				<x-offset-m archive="y">0.51</x-offset-m>
+				<y-offset-m archive="y">1.28</y-offset-m>
+				<z-offset-m archive="y">-16.98</z-offset-m>
+			</config>
+		</view>
+		
+		<view n="103">
 			<name>Engine Left</name>
 			<type>lookfrom</type>
 			<internal archive="y">true</internal>
@@ -124,7 +141,8 @@
 				<z-offset-m archive="y">-9.02</z-offset-m>
 			</config>
 		</view>
-		<view n="102">
+
+		<view n="104">
 			<name>Engine Right</name>
 			<type>lookfrom</type>
 			<internal archive="y">true</internal>
@@ -139,8 +157,8 @@
 				<z-offset-m archive="y">-9.02</z-offset-m>
 			</config>
 		</view>
-
-		<view n="103">
+		
+		<view n="105">
 			<name>Right Wing</name>
 			<type>lookfrom</type>
 			<internal archive="y">true</internal>
@@ -155,7 +173,8 @@
 				<z-offset-m archive="y">2.07</z-offset-m>
 			</config>
 		</view>
-		<view n="104">
+
+		<view n="106">
 			<name>Left Wing</name>
 			<type>lookfrom</type>
 			<internal archive="y">true</internal>
@@ -171,7 +190,7 @@
 			</config>
 		</view>
 
-		<view n="105">
+		<view n="107">
 			<name>First Class</name>
 			<type>lookfrom</type>
 			<internal archive="y">true</internal>
@@ -186,7 +205,8 @@
 				<z-offset-m archive="y">-13.30</z-offset-m>
 			</config>
 		</view>
-		<view n="106">
+
+		<view n="108">
 			<name>Economy Class</name>
 			<type>lookfrom</type>
 			<internal archive="y">true</internal>
@@ -199,22 +219,6 @@
 				<x-offset-m archive="y">0</x-offset-m>
 				<y-offset-m archive="y">1.60</y-offset-m>
 				<z-offset-m archive="y">-5.00</z-offset-m>
-			</config>
-		</view>
-
-		<view n="107">
-			<name>Overhead Panel</name>
-			<type>lookfrom</type>
-			<internal archive="y">true</internal>
-			<config>
-				<from-model type="bool">true</from-model>
-				<from-model-idx type="int">0</from-model-idx>
-				<default-field-of-view-deg type="double">108</default-field-of-view-deg>
-				<pitch-offset-deg>50</pitch-offset-deg>
-				<heading-offset-deg>0</heading-offset-deg>
-				<x-offset-m archive="y">0</x-offset-m>
-				<y-offset-m archive="y">1.26</y-offset-m>
-				<z-offset-m archive="y">-17.26</z-offset-m>
 			</config>
 		</view>
 	</sim>
